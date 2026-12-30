@@ -1,0 +1,271 @@
+{
+  "caseStudies": [
+    {
+      "id": "p1",
+      "code": "PROJ-01",
+      "status": "PLANNED",
+      "title": "Digital Payments \u2014 Transaction Monitoring & Risk Intelligence",
+      "categories": [
+        "AML",
+        "Fraud",
+        "SQL",
+        "Power BI"
+      ],
+      "dataset": "PaySim synthetic mobile money dataset",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "High-volume real-time payment flows where layering and rapid cash-out cycles blend into routine consumer activity.",
+      "objectives": [
+        "Build investigation-ready SQL schema.",
+        "Create velocity & balance-depletion rules.",
+        "Design Power BI monitoring dashboard."
+      ],
+      "risks": [
+        "Rapid TRANSFER followed by full CASH_OUT depletion",
+        "Near-100% balance drain transfers",
+        "Velocity spikes vs. account baseline"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    },
+    {
+      "id": "p2",
+      "code": "PROJ-02",
+      "status": "PLANNED",
+      "title": "AML Transaction Pattern Analysis",
+      "categories": [
+        "AML",
+        "SQL",
+        "Intelligence"
+      ],
+      "dataset": "IBM AMLSim",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "Single-transaction threshold rules miss coordinated fan-in, fan-out, cycle transfers, and structuring.",
+      "objectives": [
+        "Model account-to-account relationships.",
+        "Detect multi-hop & cycle patterns in SQL.",
+        "Draft investigation summary templates."
+      ],
+      "risks": [
+        "Fan-in aggregation into a single hub",
+        "Fan-out dispersion to unrelated beneficiaries",
+        "Short-window round-trip cycles"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    },
+    {
+      "id": "p3",
+      "code": "PROJ-03",
+      "status": "PLANNED",
+      "title": "Financial Crime Analytics Research",
+      "categories": [
+        "Power BI",
+        "Intelligence",
+        "SQL"
+      ],
+      "dataset": "SAML-D (subject to availability)",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "Executive reporting requires realistic typology diversity and clear payment-channel risk context.",
+      "objectives": [
+        "Verify dataset availability & schema.",
+        "Document data quality & segmentation checks.",
+        "Prototype typology research dashboard."
+      ],
+      "risks": [
+        "Channel mismatches vs. expected profile",
+        "Unusual cross-corridor activity concentration"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    }
+  ],
+  "sqlProjects": [
+    {
+      "id": "sql-1",
+      "code": "SQL-01",
+      "status": "PLANNED",
+      "title": "Transaction Velocity & Burst Detection Queries",
+      "dataset": "[UPLOAD DATASET LATER \u2014 e.g. PaySim CSV]",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "Isolating rapid bursts of outbound transfers and full-balance cash-outs inside large transaction tables using window functions.",
+      "objectives": [
+        "Write CTE pipelines for rolling 24-hour transaction counts.",
+        "Flag accounts crossing illustrative velocity baselines.",
+        "Export clean alert tables for investigation documentation."
+      ],
+      "risks": [
+        "Multiple outbound transfers within a short window",
+        "High outbound-to-balance depletion ratios"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    },
+    {
+      "id": "sql-2",
+      "code": "SQL-02",
+      "status": "PLANNED",
+      "title": "Fan-In & Fan-Out Hub Aggregation Queries",
+      "dataset": "[UPLOAD DATASET LATER \u2014 e.g. IBM AMLSim CSV]",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "Detecting coordinated consolidation hubs where many originators send funds to a single beneficiary account.",
+      "objectives": [
+        "Build multi-day GROUP BY & DISTINCT sender queries.",
+        "Rank accounts by unique counterparty count and volume.",
+        "Prepare repeatable SQL screening views for analysts."
+      ],
+      "risks": [
+        "Sudden spike in distinct inbound senders",
+        "Immediate redistribution to unrelated beneficiaries"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    }
+  ],
+  "pbiProjects": [
+    {
+      "id": "pbi-1",
+      "code": "PBI-01",
+      "status": "PLANNED",
+      "title": "AML Alert Queue & Monitoring Dashboard",
+      "dataset": "[UPLOAD DATASET LATER \u2014 CSV / XLSX]",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "Presenting transaction monitoring volumes, escalated alerts, and SLA turnaround clearly for compliance stakeholders.",
+      "objectives": [
+        "Build executive KPI cards for alert inflow & escalations.",
+        "Create interactive channel & typology drill-down charts.",
+        "Track illustrative queue ageing without exposing real data."
+      ],
+      "risks": [
+        "Rising alert concentration in specific payment channels",
+        "Spike in high-priority escalations"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    },
+    {
+      "id": "pbi-2",
+      "code": "PBI-02",
+      "status": "PLANNED",
+      "title": "Financial Crime Risk Segmentation Report",
+      "dataset": "[UPLOAD DATASET LATER \u2014 CSV / XLSX]",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "Visualizing customer and account exposure bands so investigators prioritize higher-risk typologies efficiently.",
+      "objectives": [
+        "Design tier-based risk segmentation visuals with DAX.",
+        "Add slicer filters for payment type and review band.",
+        "Produce clean portfolio-ready dashboard screenshots."
+      ],
+      "risks": [
+        "Outlier clusters in upper exposure tiers",
+        "Unusual corridor or channel mix shifts"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    }
+  ],
+  "analysisProjects": [
+    {
+      "id": "da-1",
+      "code": "DA-01",
+      "status": "PLANNED",
+      "title": "Customer Behaviour & Baseline Outlier Study",
+      "dataset": "[UPLOAD DATASET LATER \u2014 CSV / XLSX]",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "Separating genuine financial crime anomalies from normal seasonal or high-volume retail customer behaviour.",
+      "objectives": [
+        "Establish baseline volume & frequency profiles by segment.",
+        "Compare outlier clusters against known AML typologies.",
+        "Summarize findings into clear analyst-ready takeaways."
+      ],
+      "risks": [
+        "Sudden jump above historical account baseline",
+        "Dormant account reactivation with high-value flows"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    },
+    {
+      "id": "da-2",
+      "code": "DA-02",
+      "status": "PLANNED",
+      "title": "False-Positive Reduction & Threshold Review Framework",
+      "dataset": "[UPLOAD DATASET LATER \u2014 CSV / XLSX]",
+      "datasetUrl": "",
+      "githubUrl": "",
+      "linkedinUrl": "",
+      "problem": "Overly broad monitoring rules create unnecessary alert fatigue while masking genuinely suspicious activity.",
+      "objectives": [
+        "Analyze alert distribution across illustrative rule thresholds.",
+        "Document trade-offs between recall and false-positive volume.",
+        "Recommend structured review tiers for queue efficiency."
+      ],
+      "risks": [
+        "Repeated low-risk alerts from single rule trigger",
+        "Concentration of escalations in narrow amount bands"
+      ],
+      "screenshots": [],
+      "chartData": {
+        "type": "bar",
+        "labels": [],
+        "datasets": []
+      },
+      "storytelling": "Pending project execution \u2014 final storytelling and conclusion will be added once analysis is complete."
+    }
+  ]
+}
